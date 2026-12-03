@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="img1">
+<header class="header">
+        <div class="logo">VIOLEX<span>TOURS</span></div>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="Destination.html">Destination</a>
+            <a href="About us.html">About Us</a>
+             <a href="services.html">services</a>
+             <a href="contact.html">contact</a>
+            <a href="book now.html">Book Now</a>
+
+        </nav>
+    </header>
+    <main>
+
+    <section class="booking-section" >
+        <div class="heading">
+            <h2>Book Your Trip </h2>
+            <p>Fill in the details below to request your travel  booking</p>
+        </div>
+        <div class="booking-container">
+            <form onsubmit="return bookhere(event)"> 
+            <div class="booking-grid">
+                <div class="form-group">
+                    <label for="name" >Full Name:</label>
+                    <input type="text"  id="name"  name="name" placeholder="Enter your full name">
+                    <p class="error" id="nameError"></p>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="email" >Email Address:</label>
+                    <input type="email"  id="email" name="email" placeholder="Enter your email">
+                    <p class="error" id="emailError"></p>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="phone" >Phone Number:</label>
+                    <input type="tel"  id="phone" name="phone" placeholder="+256... ">
+                    <p class="error" id="phoneError"></p>
+                </div>
+                <br>
+                <br>
+                <div class="form-group">
+                    <label for="destination" >Destination:</label>
+                    <select  id="destination" name="destination">
+                        <option value="">Select destination</option>
+                        <option value="Kampala" >Kampala</option>
+                        <option value="Kalangala" >Kalangala</option>
+                        <option value="Kasese" >Kasese</option>
+                        <option value="Entebe" >Entebe</option>
+                        <option value="Munyonyo" >Munyonyo</option>
+                        <option value="Jinja" >Jinja</option>
+                        <option value="other" >other</option>
+                    </select>
+                    <p class="error" id="destinationError"></p>
+
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="departure" >Departure Date:</label>
+                    <input type="date" id="departure" name="departure">
+                    <p class="error" id="departureError"></p>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="returnDate">Return Date:</label>
+                    <input type="date"  id="returnDate" name="returnDate">
+                    <p class="error" id="returnDateError"></p>
+                </div>
+                <p></p>
+                 <br>
+                <div class="form-group">
+                    <label for="travelers">Number of Travelers:</label>
+                    <select  id="travelers" name="travelers">
+                        <option value="">Select travelers</option>
+                        <option value="1" >1</option>
+                        <option value="2" >2</option>
+                        <option value="3" >3</option>
+                        <option value="4" >4</option>
+                        <option value="5" >5</option>
+                        <option value="6+" >6+</option>
+                        
+                    </select>
+                    <p class="error" id="travelersError"></p>
+
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="travelType" >Travel Type:</label>
+                    <select  id="travelType" name="travelType">
+                        <option value="">Select Travel Type</option>
+                        <option value="Holiday">Holiday</option>
+                        <option value="Business">Business</option>
+                        <option value="Family">Family</option>
+                        <option value="Adventure">Adventure</option>
+                        
+
+                    </select>
+                    <p class="error" id="travelTypeError"></p>
+
+                </div>
+                <br>
+                
+                <div class="form-group full-width">
+                    <label for="message">Additional Information</label>
+                    <textarea  id="message" name="message" rows="5" placeholder="Tell us More About Your Trip..."></textarea> <br>
+                    <p class="error" id="messageError"></p>
+                    <br>
+             </div>
+            </div>
+            <p id="successMessage" class="success"></p>
+             <button type="submit" class="submit-btn">Submit Booking Request</button>
+             <p class="error" id="error2"></p>
+            </form>
+            
+        </div>
+
+    </section>
+    </main>
+
+    <div class="continue">
+                        <h3>Click Next to go to another page</h3>
+                        <button><a href="index.html">Next</a></button>
+
+                    </div>
+    <footer class="footer">
+        <h2>VIOLEX TOURS &amp; TRAVEL</h2>
+        <p>Your Journey, Our Passion.</p>
+        <p>© 2026 Violex Tours &amp; Travel Agency.
+            All Rights Reserved.
+        </p>
+    
+    </footer>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

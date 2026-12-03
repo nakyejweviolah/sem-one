@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">VIOLEX<span>TOURS</span></div>
+        <div class="menu-toggle" onclick="togglemenu()"></div>
+        <nav id="navbar">
+            <a href="index.html">Home</a>
+            <a href="Destination.html">Destination</a>
+            <a href="About us.html">About Us</a>
+             <a href="services.html">services</a>
+             <a href="contact.html">contact</a>
+            <a href="book now.html">Book Now</a>
+
+        </nav>
+    </header>
+    <p></p>
+    <p></p>
+    <p></p>
+
+                 <div class="search-box">
+                    <h3>Find Your Next Adventure</h3>
+                    <div class="search-grid">
+                        <select  id="quickDestination">
+                            <option value="">Choose Destination</option>
+                            <option value="Kampala" >Kampala</option>
+                            <option value="Kalangala" >Kalangala</option>
+                            <option value="Kasese" >Kasese</option>
+                            <option value="Entebe" >Entebe</option>
+                            <option value=" Munyonyo" >Munyonyo</option>
+
+                        </select>
+                        <input type="date" id="quickDate">
+                        <select  id="quickTravelers" required>
+                            <option value="">Travelers</option>
+                            <option value="1" >1</option>
+                            <option value="2" >2</option>
+                            <option value="3" >3</option>
+                            <option value="4" >4</option>
+                            <option value="5+" >5+</option>
+                        </select>
+                        <button class="btn" onclick="searchDestination()">Search Trips</button>
+                    
+
+
+                    </div>
+
+                 </div>
+                    <!-- DESTINATION-->
+                     <section class="destinations">
+                        <div class="section-heading">
+                            <h2>Popular Destination</h2>
+                            <p>Explore  some of our most exciting travel destinations with Violex tours.</p>
+
+                        </div>
+                        <div class="destination-grid" >
+                            <div class="destination-card">
+                                <img src="kampala.png" alt="">
+                            
+                            
+                                <div class="destination-info" >
+                                    <h3>Kampala </h3>
+                                    <P>Experience Luxury, Shopping and beautiful Architecture.</P>
+                                    <div class="price">Request a Quote</div>
+                                   <a href="book now.html"><button class="btn">Book Now</button></a>
+
+
+                                </div>
+
+                                
+                            </div>
+                            <div class="destination-card">
+                                <img src="ssesse.png" alt="">
+
+                                <div class="destination-info"> 
+                                <h3>Kalangala, </h3>
+                                <p> Beautiful Beaches and tropical Adventure</p>
+                                <div class="price">Request a Quote</div>
+                                <a href="book now.html"><button class="btn">Book Now</button></a>
+                                </div>
+                            </div>
+                            <div class="destination-card">
+                                <img src="rwenzori.png" alt="">
+                                <div class="destination-info">
+                                    <h3>Kasese,</h3>
+                                    <p>Discover widlife and unforgettabe African Adventures.</p>
+                                    <div class="price">Request a Quote</div>
+                                      <a href="book now.html"><button class="btn">Book Now</button></a>
+                                  
+
+                                </div>
+                            </div>
+                            <div class="destination-card">
+                                <img src="romance.png">
+                                <div class="destination-info">
+                                    <h3>Kabale </h3>
+                                    <p>Discover Romance, culture and iconic Landmarks</p>
+                                    <div class="price">Request a Quote</div>
+                                      <a href="book now.html"><button class="btn">Book Now</button></a>
+                                </div>
+                            </div>
+                                 <div class="destination-card">
+                                    <img src="wildlife.png" alt="">
+                                <div class="destination-info">
+                                    <h3>Lake victoria, Munyonyo</h3>
+                                    <p>Relax at beautiful coastal resorts and Beaches.</p>
+                                    <div class="price">Request a Quote</div>
+                                      <a href="book now.html"><button class="btn">Book Now</button></a>
+                                </div>
+                            </div>
+                                 <div class="destination-card">
+                                    <img src="Nile.png" alt="" >
+                                <div class="destination-info">
+                                    <h3>Jinja</h3>
+                                    <p>Explore nature culture and amazing local destinations</p>
+                                    <div class="price">Request a Quote</div>
+                                      <a href="book now.html"><button class="btn">Book Now</button></a>
+                                </div>
+                            </div>
+                        </div>
+                     </section>
+                     <div class="continue">
+                        <h3>Click Next to go to another page</h3>
+                        <button><a href="About us.html">Next</a></button>
+
+                    </div>
+                     <footer>
+        <h2>VIOLEX TOURS & TRAVEL</h2>
+        <p>Your Journey, Our Passion.</p>
+        <p>© 2026 Violex Tours & Travel Agency.
+            All Rights Reserved
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
